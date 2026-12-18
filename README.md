@@ -1,75 +1,31 @@
-# React + TypeScript + Vite
+# 🎄 Christmas Friend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🎅 About
 
-Currently, two official plugins are available:
+Christmas Friend is a small Christmas project designed to make organising a Secret Santa exchange easier, more interactive, and a little more festive.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A simple, festive Secret Santa web application built for Christmas 2026 (exclusively for the class of ECE 2026-30 of RIT Kottayam). Participants can enter their unique access codes to discover their assigned Secret Santa recipient and share a personalised assignment card.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Secret Santa assignments:** Each participant is assigned exactly one recipient.
+- **Unique access codes:** Participants use individual access codes to reveal their assignments.
+- **No self-assignments:** Nobody gets assigned to themselves.
+- **One-to-one distribution:** Every participant receives exactly one assignment.
+- **Persistent assignments:** Participants can revisit their assignments using the same access code.
+- **Gift reveal experience:** A festive interface with an interactive gift reveal.
+- **Shareable cards:** Generate and share personalised assignment cards as images.
+- **Responsive design:** Works on desktop and mobile devices.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Firebase Firestore
+- Firebase Hosting
+- Firebase Admin SDK
+- html-to-image
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Made with ❤️ for Christmas 2026.
