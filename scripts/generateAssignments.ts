@@ -1,14 +1,3 @@
-
-const students: string[] = [
-  "Alice",
-  "Bob",
-  "Charlie",
-  "David",
-  "Emma",
-  "Frank",
-];
-
-
 import { randomInt } from "crypto";
 import { readFileSync, writeFileSync } from "fs";
 import path from "path";
@@ -18,6 +7,7 @@ import {
   FieldValue,
   getFirestore,
 } from "firebase-admin/firestore";
+import { students } from "./students";
 
 const COLLECTION = "assignments";
 const CODE_LENGTH = 10;

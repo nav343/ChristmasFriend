@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "christmas-friend-38590"
+  },
+  "targets": {
+    "christmas-friend-38590": {
+      "hosting": {
+        "christmas-friend": [
+          "christmas-friend"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
